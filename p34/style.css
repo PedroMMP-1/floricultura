@@ -1,0 +1,138 @@
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+  text-align: center;
+  padding: 20px;
+  background-color: #FFDDEE;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 100%;
+}
+
+.titulo {
+  font-size: 2em;
+  color: #8B008B;
+}
+
+.slogan {
+  font-size: 1em;
+  color: #666;
+}
+
+/* MENU */
+.menu {
+  background-color: #F8C8DC;
+  padding: 10px;
+  text-align: center;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #4B0082;
+  font-weight: bold;
+}
+
+/* SEÇÕES DE CONTEÚDO */
+.conteudo-dispositivo {
+  display: none;
+  padding: 20px;
+  text-align: center;
+}
+
+.imagem-produto, .galeria img {
+  width: 80%;
+  max-width: 300px;
+  margin: 15px auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* RODAPÉ */
+.rodape {
+  text-align: center;
+  padding: 15px;
+  background-color: #F2F2F2;
+  color: #555;
+  font-size: 0.9em;
+}
+
+/* ESTILOS RESPONSIVOS */
+
+/* Dispositivos pequenos */
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: #FFE4E1;
+    color: #8B0000;
+  }
+  .conteudo-dispositivo.pequeno {
+    display: block;
+  }
+}
+
+/* Dispositivos médios */
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+  body {
+    background-color: #FFF0F5;
+    color: #4B0082;
+  }
+  .conteudo-dispositivo.medio {
+    display: block;
+  }
+}
+
+/* Dispositivos grandes */
+@media only screen and (min-width: 1025px) {
+  body {
+    background-color: #FFFACD;
+    color: #2F4F4F;
+  }
+  .conteudo-dispositivo.grande {
+    display: block;
+  }
+}
+
+/* Impressão */
+@media print {
+  body {
+    background-color: #FFF;
+    color: #000;
+  }
+  .cabecalho, .menu, .rodape, .conteudo-dispositivo:not(.impressao) {
+    display: none;
+  }
+  .conteudo-dispositivo.impressao {
+    display: block;
+    padding: 0;
+  }
+}
